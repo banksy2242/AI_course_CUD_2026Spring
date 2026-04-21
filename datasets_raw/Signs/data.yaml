@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['exit-sign']
+
+roboflow:
+  workspace: anshuls-workspace-mipan
+  project: emergency-exit-signs-v2-rppdf
+  version: 1
+  license: MIT
+  url: https://universe.roboflow.com/anshuls-workspace-mipan/emergency-exit-signs-v2-rppdf/dataset/1
